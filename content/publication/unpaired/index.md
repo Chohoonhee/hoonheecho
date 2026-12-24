@@ -8,7 +8,7 @@ author_notes:
   - "Equal contribution"
   - "Equal contribution"
   - "Advisor"
-publication: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026"
+publication: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026, Highlight"
 publication_types: ["1"]
 date: 2026-03-18
 image:
