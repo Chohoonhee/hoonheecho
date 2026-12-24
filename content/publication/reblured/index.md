@@ -8,7 +8,7 @@ author_notes:
   - "Equal contribution"
   - "Equal contribution"
   - "Advisor"
-publication: "AAAI Conference on Artificial Intelligence (AAAI) 2027"
+publication: "AAAI Conference on Artificial Intelligence (AAAI) 2027, Oral"
 publication_types: ["1"]
 date: 2026-12-07
 url_pdf: "https://arxiv.org/abs/2612.10575"
